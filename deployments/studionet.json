@@ -1,0 +1,30 @@
+{
+  "network": "studionet",
+  "label": "Studionet",
+  "rpc": "https://studio.genlayer.com/api",
+  "chain_id": 61999,
+  "explorer": "https://explorer-studio.genlayer.com",
+  "contract_address": "0x4657B33fc48a93f410Cb79162fE682541c595A5d",
+  "deployer": "0x027A16dbB0eD8ADEcDcBd175096982637e81B830",
+  "deploy_tx": "0x939e73e86996d0733cd8a1d24cab44a98bcc1484b7261b1a09845f01b097b51d",
+  "cases": {
+    "case-a": {
+      "agreement_id": "1",
+      "create_tx": "0xe6927dabdc1d12713af8839836cb51dfdd2e044a4d89e64c0c17ce09f21d2b1b",
+      "dispute_tx": "0x25fab08b3c56ffe310e0e4c612a713c152588cd17cdffdbc92551df5381514d7",
+      "adjudicate_tx": "0x277537478fcd165c972546dd794298511659e5a905c982267889b5f2c2af952a"
+    },
+    "case-b": {
+      "agreement_id": "2",
+      "create_tx": "0x41c581c994f265c2b8296d5761e65f0e42baddfc855d1b9625c1b4fa20e1a87b",
+      "dispute_tx": "0xf9ce3602fb40db16be25a3aa15e5b1d1f6b309aeeef907f2eb2edeb7b9b2d430",
+      "adjudicate_tx": "0x81e7b291b0cd09352c2b0a8fac3675e6ae22bd2a282357e2f49808d4573d72f2"
+    },
+    "case-c": {
+      "agreement_id": "4",
+      "create_tx": "0x60de47e43c1b847b4f12fcef2765982e6b03dd6edc373dda41e1f289a82a3db8",
+      "dispute_tx": "0x49cac3bce189ddae9cb2a6b3f9e484a30c91315aa4492a912065adab80389612",
+      "adjudicate_tx": "0x86276b62256347816a903beab0c9dacd1ebd71a8a9508edde94e95ab04a8ed38"
+    }
+  }
+}

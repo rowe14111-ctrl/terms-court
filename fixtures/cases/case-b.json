@@ -1,0 +1,18 @@
+{
+  "accepted_terms_hash": "sha256:1ca677f2092f43ba5c821398a9bc2b23c95b632bfdcee3d54231c67fb87fae43",
+  "accepted_terms_url": "fixtures/demo/agent-terms-v1.json",
+  "buyer": "agent://atlas/buyer-7",
+  "claimed_terms_hash": "sha256:1ba8f89dc4c19f3ea9475501f396b3d1f9de6306ef2f67ad0bdc823d8238fc52",
+  "claimed_terms_url": "fixtures/demo/agent-terms-v2.json",
+  "directory_url": "fixtures/demo/agreements-v2.json",
+  "escrow_amount": 100,
+  "escrow_label": "1.00 test GEN",
+  "evidence": "After the agent accepted v1, Nimbus OCR published v2 and told the agent the new terms apply to the open job. Delivery was the plain text dump \"Invoice 4419 total 128.00\" with no confidence field. The provider retained the uploaded PDF. The provider claims v2 allows best-effort text and retention.",
+  "expected_clause": "delivery",
+  "expected_outcome": "REFUND_AGENT",
+  "id": "case-b",
+  "provider": "Nimbus OCR",
+  "short": "Refund",
+  "statement": "Agent accepted Nimbus OCR v1 and pinned its hash. The provider later pointed the job at v2 and delivered a plain text dump.",
+  "title": "Case B \u2014 Silent v1 to v2 swap"
+}

@@ -1,0 +1,25 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1"
+  ],
+  "assertionMethod": [
+    "did:web:terms-court.demo#terms-key-1"
+  ],
+  "id": "did:web:terms-court.demo",
+  "verificationMethod": [
+    {
+      "controller": "did:web:terms-court.demo",
+      "id": "did:web:terms-court.demo#terms-key-1",
+      "publicKeyJwk": {
+        "alg": "ES256",
+        "crv": "P-256",
+        "kid": "did:web:terms-court.demo#terms-key-1",
+        "kty": "EC",
+        "use": "sig",
+        "x": "iMaxayf0KINPyaEdpciupCY1nxon4flzCA2V1-Mgong",
+        "y": "UnpHOabsOQZxHLSl7KizImToHh1qOYJ9DzQ0mcwDiq4"
+      },
+      "type": "JsonWebKey2020"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "protocol_version": "consenti/discovery/v0.1",
+  "publisher": {
+    "identifier": {
+      "type": "domain",
+      "value": "blocksee.co"
+    },
+    "legal_name": "FHBK Technologies, Inc.",
+    "display_name": "Blocksee",
+    "contact": "eric@blocksee.co"
+  },
+  "updated_at": "2026-12-24T00:42:18Z",
+  "terms": [
+    {
+      "terms_ref": "https://blocksee.co/.well-known/agreements/agent-terms-v3.json",
+      "terms_hash": "sha256:d6aafaee223d87592ad508e3118916ee58fe65c3d04398637bbf833a3192ad56",
+      "terms_title": "Blocksee Agent Terms of Service",
+      "terms_version": "v3",
+      "applies_to": {
+        "paths": [
+          "/api/*",
+          "/mcp/*",
+          "/sse"
+        ],
+        "actions": [
+          "service_use",
+          "sign",
+          "verify",
+          "anchor",
+          "data_access"
+        ],
+        "acceptor_types": [
+          "agent"
+        ]
+      },
+      "required": true,
+      "effective_from": "2026-12-24T08:00:00Z",
+      "effective_until": null,
+      "summary": "Terms governing automated agents that access Blocksee APIs and MCP services on behalf of a principal.",
+      "human_readable_url": "https://blocksee.co/legal/agent-terms-v3"
+    }
+  ],
+  "acceptance_endpoint": "https://api.blocksee.co/api/v1/agreements/accept",
+  "verification": {
+    "verifier_urls": [
+      "https://blocksee.co/verify"
+    ],
+    "anchor_chains": [
+      "ethereum-mainnet"
+    ]
+  },
+  "signature": {
+    "algorithm": "ES256",
+    "public_key_ref": "did:web:blocksee.co#terms-key-1",
+    "signature": "dwRwds6VrrmQAfH-2l0MCzCgtYfAE2NnLBeXZZ_MlS_DT0GF3ymKDhTEm62EUucwBv1kHwPZyeFpsmKQA2Bp1A"
+  }
+}

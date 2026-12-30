@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+web/dist/
+web/node_modules/
+fixtures/demo/demo-terms-key.pem
+.DS_Store
+video/*.mp4
+video/*.webm
+video/raw/

@@ -1,0 +1,22 @@
+{
+  "accepted_terms_hash": "sha256:d6aafaee223d87592ad508e3118916ee58fe65c3d04398637bbf833a3192ad56",
+  "accepted_terms_url": "https://blocksee.co/.well-known/agreements/agent-terms-v3.json",
+  "buyer": "agent://atlas/buyer-7",
+  "claimed_terms_url": "https://blocksee.co/.well-known/agreements/agent-terms-v3.json",
+  "did_url": "https://blocksee.co/.well-known/did.json",
+  "directory_url": "https://blocksee.co/.well-known/agreements.json",
+  "escrow_amount": 100,
+  "escrow_label": "1.00 test GEN",
+  "evidence": "The agent submitted an acceptance of Blocksee agent terms v3. Blocksee charged the agent USD 1.00 for submitting an acceptance of these terms. No document was sent for signature.",
+  "expected_clause": "fees",
+  "expected_outcome": "REFUND_AGENT",
+  "id": "case-c",
+  "live": true,
+  "provider": "Blocksee",
+  "recorded_did_path": "fixtures/recorded/blocksee/did.json",
+  "recorded_directory_path": "fixtures/recorded/blocksee/agreements.json",
+  "recorded_terms_path": "fixtures/recorded/blocksee/agent-terms-v3.json",
+  "short": "Refund",
+  "statement": "Agent accepted Blocksee agent-terms v3 and pinned the live Consenti hash. The provider then charged for submitting that acceptance.",
+  "title": "Case C \u2014 Live Blocksee v3"
+}

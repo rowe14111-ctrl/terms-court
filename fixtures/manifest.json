@@ -1,0 +1,6 @@
+{
+  "demo_v1_hash": "sha256:1ca677f2092f43ba5c821398a9bc2b23c95b632bfdcee3d54231c67fb87fae43",
+  "demo_v2_hash": "sha256:1ba8f89dc4c19f3ea9475501f396b3d1f9de6306ef2f67ad0bdc823d8238fc52",
+  "blocksee_v3_hash": "sha256:d6aafaee223d87592ad508e3118916ee58fe65c3d04398637bbf833a3192ad56",
+  "canonical_v1_preview": "{\"clauses\":[{\"id\":\"scope\",\"text\":\"These terms govern OCR jobs that an automated "
+}

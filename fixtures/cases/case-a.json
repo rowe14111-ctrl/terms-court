@@ -1,0 +1,16 @@
+{
+  "accepted_terms_hash": "sha256:1ca677f2092f43ba5c821398a9bc2b23c95b632bfdcee3d54231c67fb87fae43",
+  "accepted_terms_url": "fixtures/demo/agent-terms-v1.json",
+  "buyer": "agent://atlas/buyer-7",
+  "claimed_terms_url": "fixtures/demo/agent-terms-v1.json",
+  "directory_url": "fixtures/demo/agreements-v1.json",
+  "escrow_amount": 100,
+  "escrow_label": "1.00 test GEN",
+  "evidence": "Nimbus OCR returned {\"confidence\":0.97,\"text\":\"Invoice 4419 total 128.00\"}. The uploaded PDF was deleted after the response. The job was billed at USD 1.00. The provider did not retain the document.",
+  "expected_outcome": "RELEASE_PROVIDER",
+  "id": "case-a",
+  "provider": "Nimbus OCR",
+  "short": "Release",
+  "statement": "Agent pays 1.00 test GEN for one OCR job under the pinned Nimbus OCR v1 terms.",
+  "title": "Case A \u2014 Compliant delivery"
+}

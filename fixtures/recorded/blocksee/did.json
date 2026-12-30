@@ -1,0 +1,26 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:blocksee.co",
+  "verificationMethod": [
+    {
+      "id": "did:web:blocksee.co#terms-key-1",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:blocksee.co",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "Kb_pUZOoVLFh-Bi5v7SOl54ZSmox5Lz8o30jWlhk0ak",
+        "y": "srBtAF4aWSc47jT0A8vV0Bcu5LQbmBQeWM6E-tMVisE",
+        "alg": "ES256",
+        "use": "sig",
+        "kid": "did:web:blocksee.co#terms-key-1"
+      }
+    }
+  ],
+  "assertionMethod": [
+    "did:web:blocksee.co#terms-key-1"
+  ]
+}
